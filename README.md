@@ -977,6 +977,7 @@
 
 - [Kraken.io - Online Image Optimizer](https://kraken.io/web-interface)
 - [TinyJPG - Compress JPEG images intelligently](https://tinyjpg.com/)
+- [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally.
 
 > Font Icon 在线生成工具
 
